@@ -1,0 +1,8 @@
+/config/secrets.php
+config/secrets.php
+**/secrets.php
+diagnostico-db.php
+config/prueba-bloqueo.txt
+*.zip
+.env
+.env.*
